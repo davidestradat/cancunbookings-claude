@@ -1,0 +1,30 @@
+{
+  "name": "cancunbookings",
+  "owner": {
+    "name": "CancunBookings",
+    "email": "bookings@cancunbookings.com"
+  },
+  "metadata": {
+    "description": "Private airport transfers in Cancun and the Riviera Maya: prices and booking pages inside Claude.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cancunbookings",
+      "source": "./plugins/cancunbookings",
+      "description": "Get the price of a private transfer in Cancun, Playa del Carmen, Tulum and the Riviera Maya, and a booking page with your trip and details filled in.",
+      "version": "1.1.0",
+      "category": "travel",
+      "homepage": "https://cancunbookings.com",
+      "keywords": [
+        "cancun",
+        "airport transfer",
+        "riviera maya",
+        "tulum",
+        "playa del carmen",
+        "travel",
+        "booking"
+      ]
+    }
+  ]
+}

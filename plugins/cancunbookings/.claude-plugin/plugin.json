@@ -1,0 +1,25 @@
+{
+  "name": "cancunbookings",
+  "displayName": "CancunBookings",
+  "version": "1.1.0",
+  "description": "Get the price of a private transfer in Cancun and the Riviera Maya, with pickup and cancellation rules, and a booking page with your trip and details filled in.",
+  "author": {
+    "name": "CancunBookings",
+    "email": "bookings@cancunbookings.com",
+    "url": "https://cancunbookings.com"
+  },
+  "homepage": "https://cancunbookings.com",
+  "license": "MIT",
+  "keywords": [
+    "cancun",
+    "airport transfer",
+    "riviera maya",
+    "tulum",
+    "playa del carmen",
+    "travel",
+    "booking"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://cancunbookings.com/privacy",
+  "termsOfServiceUrl": "https://cancunbookings.com/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cancunbookings": {
+      "type": "http",
+      "url": "https://cancunbookings.com/mcp"
+    }
+  }
+}
